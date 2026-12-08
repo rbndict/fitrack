@@ -1,0 +1,23 @@
+FitTrack + XAMPP MySQL
+======================
+
+1. Start XAMPP Control Panel → Start "MySQL".
+
+2. Open phpMyAdmin (http://localhost/phpmyadmin).
+
+3. Import (optional): Database/fittrack.sql
+   The app can also create the database and tables on first run.
+
+4. Default connection (App.config):
+   Server: localhost
+   Database: fittrack
+   User: root
+   Password: (empty)
+
+   If your MySQL root has a password, edit FitTrackTPS\App.config:
+   Pwd=yourpassword;
+
+5. Build and run FitTrackTPS.exe. All saves (members, plans, payments,
+   sessions, check-ins, login users) go to MySQL.
+
+6. View data in phpMyAdmin → database "fittrack" → tables.
