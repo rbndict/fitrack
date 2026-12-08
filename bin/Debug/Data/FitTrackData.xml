@@ -1,0 +1,173 @@
+<?xml version="1.0" standalone="yes"?>
+<FitTrack>
+  <xs:schema id="FitTrack" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="FitTrack" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Plans">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PlanId" type="xs:int" minOccurs="0" />
+                <xs:element name="PlanName" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:string" minOccurs="0" />
+                <xs:element name="Period" type="xs:string" minOccurs="0" />
+                <xs:element name="Features" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Members">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MemberId" type="xs:int" minOccurs="0" />
+                <xs:element name="FullName" type="xs:string" minOccurs="0" />
+                <xs:element name="PlanName" type="xs:string" minOccurs="0" />
+                <xs:element name="StartDate" type="xs:string" minOccurs="0" />
+                <xs:element name="ExpiryDate" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Payments">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PaymentId" type="xs:int" minOccurs="0" />
+                <xs:element name="MemberName" type="xs:string" minOccurs="0" />
+                <xs:element name="PlanName" type="xs:string" minOccurs="0" />
+                <xs:element name="Amount" type="xs:string" minOccurs="0" />
+                <xs:element name="Method" type="xs:string" minOccurs="0" />
+                <xs:element name="PayDate" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Sessions">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SessionId" type="xs:int" minOccurs="0" />
+                <xs:element name="MemberName" type="xs:string" minOccurs="0" />
+                <xs:element name="Trainer" type="xs:string" minOccurs="0" />
+                <xs:element name="SessionWhen" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="CheckIns">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CheckInId" type="xs:int" minOccurs="0" />
+                <xs:element name="MemberName" type="xs:string" minOccurs="0" />
+                <xs:element name="CheckInTime" type="xs:string" minOccurs="0" />
+                <xs:element name="AccessType" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Users">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UserId" type="xs:int" minOccurs="0" />
+                <xs:element name="Username" type="xs:string" minOccurs="0" />
+                <xs:element name="Password" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Meals">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MealId" type="xs:int" minOccurs="0" />
+                <xs:element name="MemberName" type="xs:string" minOccurs="0" />
+                <xs:element name="MealName" type="xs:string" minOccurs="0" />
+                <xs:element name="Calories" type="xs:string" minOccurs="0" />
+                <xs:element name="Protein" type="xs:string" minOccurs="0" />
+                <xs:element name="Carbs" type="xs:string" minOccurs="0" />
+                <xs:element name="Fat" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Plans>
+    <PlanId>1</PlanId>
+    <PlanName>Basic Plan</PlanName>
+    <Price>499</Price>
+    <Period>month</Period>
+    <Features>Gym Access
+Basic Equipment
+Locker Access</Features>
+  </Plans>
+  <Plans>
+    <PlanId>2</PlanId>
+    <PlanName>Premium Plan</PlanName>
+    <Price>799</Price>
+    <Period>month</Period>
+    <Features>Gym Access
+All Equipment
+Personal Trainer
+Nutrition Guide</Features>
+  </Plans>
+  <Plans>
+    <PlanId>3</PlanId>
+    <PlanName>Elite Plan</PlanName>
+    <Price>1399</Price>
+    <Period>month</Period>
+    <Features>Gym Access
+All Equipment
+Personal Trainer
+Nutrition Guide + Classes</Features>
+  </Plans>
+  <Members>
+    <MemberId>1</MemberId>
+    <FullName>Ana Cruz</FullName>
+    <PlanName>Basic Plan</PlanName>
+    <StartDate>2026-10-08</StartDate>
+    <ExpiryDate>2027-01-08</ExpiryDate>
+    <Status>Active</Status>
+  </Members>
+  <Members>
+    <MemberId>2</MemberId>
+    <FullName>Mark Santos</FullName>
+    <PlanName>Premium Plan</PlanName>
+    <StartDate>2026-12-06</StartDate>
+    <ExpiryDate>2027-02-08</ExpiryDate>
+    <Status>Active</Status>
+  </Members>
+  <Members>
+    <MemberId>4</MemberId>
+    <FullName>Jomari Reyes</FullName>
+    <PlanName>Basic Plan</PlanName>
+    <StartDate>2026-11-01</StartDate>
+    <ExpiryDate>2026-12-31</ExpiryDate>
+    <Status>Active</Status>
+  </Members>
+  <Members>
+    <MemberId>5</MemberId>
+    <FullName>Sofia Mendoza</FullName>
+    <PlanName>Premium Plan</PlanName>
+    <StartDate>2026-09-15</StartDate>
+    <ExpiryDate>2026-11-30</ExpiryDate>
+    <Status>Expired</Status>
+  </Members>
+  <Members>
+    <MemberId>6</MemberId>
+    <FullName>Eriane</FullName>
+    <PlanName>Basic Plan</PlanName>
+    <StartDate>2026-12-08</StartDate>
+    <ExpiryDate>2027-01-08</ExpiryDate>
+    <Status>Active</Status>
+  </Members>
+  <Users>
+    <UserId>1</UserId>
+    <Username>admin</Username>
+    <Password>YWRtaW4=</Password>
+  </Users>
+  <Users>
+    <UserId>2</UserId>
+    <Username>Eriane Loraine</Username>
+    <Password>RXJpYW5lMw==</Password>
+  </Users>
+  <Users>
+    <UserId>3</UserId>
+    <Username>Eriane</Username>
+    <Password>RXJpYW5lMw==</Password>
+  </Users>
+</FitTrack>
